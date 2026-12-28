@@ -1,6 +1,6 @@
 {
   "source": "volcanobet.rs/bingo (tab: tickets / results=last)",
-  "updated_at": "2026-12-28T05:57:13.739Z",
+  "updated_at": "2026-12-28T15:17:54.247Z",
   "rounds_count": 120,
   "rounds": [
     {
@@ -12154,26 +12154,26 @@
         "percentage": 12.5
       }
     },
-    "updated_at": "2026-12-28T05:57:13.740Z"
+    "updated_at": "2026-12-28T15:17:54.247Z"
   },
   "rhythm": {
     "sample_gaps": 111,
     "median_ms": 228000,
     "p25_ms": 228000,
     "p75_ms": 228000,
-    "updated_at": "2026-12-28T05:57:13.742Z",
+    "updated_at": "2026-12-28T15:17:54.248Z",
     "cycle_label": "3 min 48 s"
   },
   "estimate": {
-    "current_round_number": 2747,
+    "current_round_number": 2894,
     "current_round_in_progress": true,
-    "next_round_number": 2748,
-    "next_start_estimate": "2026-12-28T06:00:57.479Z",
-    "seconds_to_next_start": 224,
+    "next_round_number": 2895,
+    "next_start_estimate": "2026-12-28T15:19:33.479Z",
+    "seconds_to_next_start": 99,
     "cycle_ms": 228000,
     "cycle_label": "3 min 48 s",
     "feed_age_seconds": 0,
     "stale": false,
-    "generated_at": "2026-12-28T05:57:13.742Z"
+    "generated_at": "2026-12-28T15:17:54.248Z"
   }
 }
